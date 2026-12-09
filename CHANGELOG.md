@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.8.3] - 2026-12-09
+
+JASCO circular dichroism ingestion. crucible-ingestion 0.3.11, crucible-postprocessing 0.1.0.
+
+### Added
+
+- `JascoCdIngestor` for JASCO J-815 circular dichroism `.jws` front/back pairs. One request per pair: the ingestor reads the other side from the dataset and adds per-side metadata, a CD gen/LDLB and g-factor summary, a thumbnail and a CSV child dataset. It also attaches each side's jws2txt text export to the dataset.
+
 ## [0.8.2] - 2026-12-07
 
 Inorganic XRD `.rasx` ingestion. crucible-ingestion 0.3.10, crucible-postprocessing 0.1.0.
@@ -188,7 +196,8 @@ First release as `crucible-ingestion-worker`: generic configuration, threaded jo
 - Unreadable or crashing messages move to the failed queue.
 - Images on ghcr from version tags, with the crucible-ingestion version in the label `gov.lbl.crucible.ingestion.version`; `CRUCIBLE_INGESTION_SPEC` builds against another crucible-ingestion.
 
-[Unreleased]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.2...HEAD
+[Unreleased]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.3...HEAD
+[0.8.3]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.2...v0.8.3
 [0.8.2]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.1...v0.8.2
 [0.8.1]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.7.1...v0.8.0
