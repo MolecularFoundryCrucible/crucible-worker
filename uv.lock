@@ -461,7 +461,7 @@ wheels = [
 
 [[package]]
 name = "crucible-ingestion"
-version = "0.3.10"
+version = "0.3.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aicspylibczi" },
@@ -469,6 +469,7 @@ dependencies = [
     { name = "h5py" },
     { name = "hyperspy" },
     { name = "igor2" },
+    { name = "jws2txt" },
     { name = "matplotlib" },
     { name = "mfid" },
     { name = "nano-crucible" },
@@ -484,9 +485,9 @@ dependencies = [
     { name = "tifffile", version = "2026.11.12", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "xmltodict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/49/de/b7488ef8817c8b100213c34f0582a18d3f57e4bb7812e5658ea3c5c6e371/crucible_ingestion-0.3.10.tar.gz", hash = "sha256:72cf3a1e024a773b23a6cceccd540ce8358f00be2e59ae06c5a838674d45077b", size = 404818, upload-time = "2026-12-07T19:00:10.704Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/77/eb/6f930aa9f58e190f25d65da27c028ecdfcb0b33d757cc1577aee79dfdd9e/crucible_ingestion-0.3.11.tar.gz", hash = "sha256:ce4a736b49d38727b8977abf1aea43389f9970321701bf3b67b31bf39e836bf6", size = 415797, upload-time = "2026-12-09T21:03:32.876Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8a/1d/908d0d5638c26b0cd0ba829bd81344cc300946d77b260d9e44920b3ccfd6/crucible_ingestion-0.3.10-py3-none-any.whl", hash = "sha256:c6dadc8739a36bc59f3a888fd259273e2e3c41642c74fb85cef5ff0d15f4c869", size = 120156, upload-time = "2026-12-07T19:00:09.277Z" },
+    { url = "https://files.pythonhosted.org/packages/77/d8/b46b50306416f79cb2cad1437c004820fa4036fd21878beccb26137a5dd2/crucible_ingestion-0.3.11-py3-none-any.whl", hash = "sha256:3e2ac4446cdfa6e5d50e726409cc14521edd731160cb19f49ccfe72659eb54be", size = 128163, upload-time = "2026-12-09T21:03:31.719Z" },
 ]
 
 [[package]]
@@ -528,7 +529,7 @@ rga = [
 
 [[package]]
 name = "crucible-worker"
-version = "0.8.2"
+version = "0.8.3"
 source = { editable = "." }
 dependencies = [
     { name = "google-cloud-secret-manager" },
@@ -552,7 +553,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "crucible-ingestion", marker = "extra == 'ingestion'", specifier = "==0.3.10" },
+    { name = "crucible-ingestion", marker = "extra == 'ingestion'", specifier = "==0.3.11" },
     { name = "crucible-postprocessing", extras = ["rga", "carrier", "insitu"], marker = "extra == 'postprocessing'", specifier = "==0.1.0" },
     { name = "google-cloud-secret-manager", specifier = ">=2.27.0" },
     { name = "nano-crucible", specifier = ">=4.0.1" },
@@ -1185,6 +1186,18 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz", hash = "sha256:0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d", size = 245115, upload-time = "2025-03-05T20:05:02.478Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl", hash = "sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67", size = 134899, upload-time = "2025-03-05T20:05:00.369Z" },
+]
+
+[[package]]
+name = "jws2txt"
+version = "1.0.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "olefile" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/2d/68/5f5688b637fbc57b1d082753a056d3f35c2eb76df18c35c1fba51b47c593/jws2txt-1.0.2.tar.gz", hash = "sha256:de00ffa219a12ffb64a40a8c0040d1b98be15b4ae9cc8f6119b5697db645a2c3", size = 97247, upload-time = "2026-11-29T19:51:25.493Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/31/e0/1a516758fbf1639884c692a3efc42842d9feb18f031ca300cce32d2d0337/jws2txt-1.0.2-py3-none-any.whl", hash = "sha256:b1a8a8b7ebe8fa413823505ba06f516fddbff7a201eb7f4cb979d6bb2a1eac4f", size = 17960, upload-time = "2026-11-29T19:51:24.236Z" },
 ]
 
 [[package]]
@@ -1901,6 +1914,15 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/b5/e0/6e38c19d1fd4dc40f087ad953c2c0dea1203994d359f253e1123ae175351/obstore-0.12.1-pp311-pypy311_pp73-musllinux_1_2_x86_64.whl", hash = "sha256:94fba14cd7d64f7a0b4da0224dcaec9c379ba7a1ddcad2c5e4c35a0b56977b61", size = 5815556, upload-time = "2026-10-27T22:50:57.387Z" },
     { url = "https://files.pythonhosted.org/packages/d8/c6/f0b45052e07d8eb2f5a6836b45babf18b06dae2019404f9af4662db6666c/obstore-0.12.1-pp311-pypy311_pp80-macosx_10_12_x86_64.whl", hash = "sha256:2edaecb8b06e6f1674f8e0375f0e25df00c4a2162c489769cd4ffc182e8069ba", size = 5424080, upload-time = "2026-10-27T22:50:58.899Z" },
     { url = "https://files.pythonhosted.org/packages/d3/b5/91046acc476a58c02731140d987cc3faed8a4dd073154b9c3eaf34965107/obstore-0.12.1-pp311-pypy311_pp80-macosx_11_0_arm64.whl", hash = "sha256:eb4fcec7658aa6929f77502edef424213db8dfe173276ae6bff67df8f95e5aff", size = 4591674, upload-time = "2026-10-27T22:51:00.972Z" },
+]
+
+[[package]]
+name = "olefile"
+version = "0.47"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/69/1b/077b508e3e500e1629d366249c3ccb32f95e50258b231705c09e3c7a4366/olefile-0.47.zip", hash = "sha256:599383381a0bf3dfbd932ca0ca6515acd174ed48870cbf7fee123d698c192c1c", size = 112240, upload-time = "2023-12-01T16:22:53.025Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/17/d3/b64c356a907242d719fc668b71befd73324e47ab46c8ebbbede252c154b2/olefile-0.47-py2.py3-none-any.whl", hash = "sha256:543c7da2a7adadf21214938bb79c83ea12b473a4b6ee4ad4bf854e7715e13d1f", size = 114565, upload-time = "2023-12-01T16:22:51.518Z" },
 ]
 
 [[package]]
