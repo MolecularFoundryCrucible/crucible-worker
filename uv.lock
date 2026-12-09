@@ -461,7 +461,7 @@ wheels = [
 
 [[package]]
 name = "crucible-ingestion"
-version = "0.3.11"
+version = "0.3.12"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aicspylibczi" },
@@ -485,9 +485,9 @@ dependencies = [
     { name = "tifffile", version = "2026.11.12", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "xmltodict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/77/eb/6f930aa9f58e190f25d65da27c028ecdfcb0b33d757cc1577aee79dfdd9e/crucible_ingestion-0.3.11.tar.gz", hash = "sha256:ce4a736b49d38727b8977abf1aea43389f9970321701bf3b67b31bf39e836bf6", size = 415797, upload-time = "2026-12-09T21:03:32.876Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/65/f42a31e8bbf2364286796744597e8d8927d87bb00ad32e93686fa4b6aa42/crucible_ingestion-0.3.12.tar.gz", hash = "sha256:c82a2014fecd9e7be4f63b467fd2b815ce78e89b1b8eea04e7badf06df6813c0", size = 419081, upload-time = "2026-12-09T22:51:40.638Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/d8/b46b50306416f79cb2cad1437c004820fa4036fd21878beccb26137a5dd2/crucible_ingestion-0.3.11-py3-none-any.whl", hash = "sha256:3e2ac4446cdfa6e5d50e726409cc14521edd731160cb19f49ccfe72659eb54be", size = 128163, upload-time = "2026-12-09T21:03:31.719Z" },
+    { url = "https://files.pythonhosted.org/packages/7d/b7/d194083ef57b14e09b7d3c7c5b89cd9c45de11a280578557dd439eee4600/crucible_ingestion-0.3.12-py3-none-any.whl", hash = "sha256:5a6bd0f4b3fdb46caebc564ff7228e6affab8d95d97be04d44905a4a81572070", size = 130648, upload-time = "2026-12-09T22:51:39.316Z" },
 ]
 
 [[package]]
@@ -529,7 +529,7 @@ rga = [
 
 [[package]]
 name = "crucible-worker"
-version = "0.8.3"
+version = "0.8.4"
 source = { editable = "." }
 dependencies = [
     { name = "google-cloud-secret-manager" },
@@ -553,7 +553,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "crucible-ingestion", marker = "extra == 'ingestion'", specifier = "==0.3.11" },
+    { name = "crucible-ingestion", marker = "extra == 'ingestion'", specifier = "==0.3.12" },
     { name = "crucible-postprocessing", extras = ["rga", "carrier", "insitu"], marker = "extra == 'postprocessing'", specifier = "==0.1.0" },
     { name = "google-cloud-secret-manager", specifier = ">=2.27.0" },
     { name = "nano-crucible", specifier = ">=4.0.1" },

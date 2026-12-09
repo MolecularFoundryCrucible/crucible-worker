@@ -1,6 +1,6 @@
 [project]
 name = "crucible-worker"
-version = "0.8.3"
+version = "0.8.4"
 
 description = "Crucible worker: runs ingestion and postprocessing jobs queued by a Crucible API"
 readme = "README.md"
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-ingestion = ["crucible-ingestion==0.3.11"]
+ingestion = ["crucible-ingestion==0.3.12"]
 postprocessing = ["crucible-postprocessing[rga,carrier,insitu]==0.1.0"]
 
 [project.urls]

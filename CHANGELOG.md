@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.8.4] - 2026-12-09
+
+Corrected Jupiter AFM metadata. crucible-ingestion 0.3.12, crucible-postprocessing 0.1.0.
+
+### Fixed
+
+- Jupiter AFM `.ibw` ingestion (`AFMIngestor`) stores each channel's statistics under its own name (they were shifted by one channel), the real x/y offsets and tip serial, and the scan's save time as the dataset timestamp. It keeps the uploader's dataset name, measurement, data type and instrument, and draws a leveled height, amplitude and phase thumbnail.
+
 ## [0.8.3] - 2026-12-09
 
 JASCO circular dichroism ingestion. crucible-ingestion 0.3.11, crucible-postprocessing 0.1.0.
@@ -196,7 +204,8 @@ First release as `crucible-ingestion-worker`: generic configuration, threaded jo
 - Unreadable or crashing messages move to the failed queue.
 - Images on ghcr from version tags, with the crucible-ingestion version in the label `gov.lbl.crucible.ingestion.version`; `CRUCIBLE_INGESTION_SPEC` builds against another crucible-ingestion.
 
-[Unreleased]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.3...HEAD
+[Unreleased]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.4...HEAD
+[0.8.4]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.3...v0.8.4
 [0.8.3]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.2...v0.8.3
 [0.8.2]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.1...v0.8.2
 [0.8.1]: https://github.com/MolecularFoundryCrucible/crucible-worker/compare/v0.8.0...v0.8.1
